@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get ShowLock</title>
+<meta name="description" content="ShowLock: keep your license, registration and insurance card ready for traffic stops, encrypted on your phone.">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1c1c1e; --muted: #5c5c60; --card: #f4f2ee; --accent: #b45309; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000000; --fg: #f2f2f7; --muted: #a1a1a6; --card: #1c1c1e; --accent: #f0a83a; } }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.8em; line-height: 1.2; margin-bottom: 0.2em; }
+  h2 { font-size: 1.3em; margin-top: 2em; }
+  h3 { font-size: 1.05em; margin: 1.4em 0 0.3em; }
+  p.lead { color: var(--muted); margin-top: 0; }
+  a { color: var(--accent); }
+  nav { font-size: 0.95em; margin-bottom: 8px; }
+  ul.links { list-style: none; padding: 0; }
+  ul.links li { background: var(--card); border-radius: 12px; padding: 14px 16px; margin: 10px 0; }
+  ul.links a { font-weight: 600; text-decoration: none; }
+  ul.links span { display: block; color: var(--muted); font-size: 0.92em; }
+  .note { color: var(--muted); font-size: 0.92em; }
+  .soon { font-size: 1.15em; font-weight: 600; margin: 1.2em 0 0.6em; }
+  .badges { display: flex; flex-wrap: wrap; gap: 12px; min-height: 56px; align-items: center; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">ShowLock</a> · <a href="support.html">Support</a></nav>
+<h1>ShowLock</h1>
+<p class="lead">Your license, registration and insurance card, ready for traffic stops: encrypted on your phone, offline, and shown with the rest of your phone locked.</p>
+<p class="soon">Coming soon to the App Store and Google Play.</p>
+<!-- Store badges go here on launch day (docs/app-store-prep.md in the app
+     repo, "Launch day"): Apple's "Download on the App Store" and Google's
+     "Get it on Google Play" badges, each linking to the store page, from the
+     official badge kits, unmodified. -->
+<div class="badges" id="badges"></div>
+<ul class="links">
+  <li><a href="support.html">Support</a><span>Contact and frequently asked questions</span></li>
+  <li><a href="privacy-policy-ios.html">Privacy Policy (iPhone)</a><span>Draft, pending attorney review</span></li>
+  <li><a href="privacy-policy.html">Privacy Policy (Android)</a><span>Draft, pending attorney review</span></li>
+</ul>
+<p class="note">ShowLock is a personal document organizer. It is not a government-issued ID or a mobile driver's license (mDL), and it doesn't replace carrying your physical license.</p>
+</main>
+</body>
+</html>
